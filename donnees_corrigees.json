@@ -1,0 +1,39 @@
+{
+  "pilotes": [
+    {"id":1,"nom":"Verstappen","prenom":"Max","age":26,"poids":67.00,"nationalite":"Néerlandais","equipe":"Red Bull Racing","numeroVoiture":1,"points":575.5,"victoires":57,"anneeDebut":2015},
+    {"id":2,"nom":"Hamilton","prenom":"Lewis","age":25,"poids":73.20,"nationalite":"Britannique","equipe":"Mercedes-AMG Petronas","numeroVoiture":44,"points":103.0,"victoires":103,"anneeDebut":2007},
+    {"id":3,"nom":"Leclerc","prenom":"Charles","age":26,"poids":30.84,"nationalite":"Monégasque","equipe":"Scuderia Ferrari","numeroVoiture":16,"points":356.0,"victoires":6,"anneeDebut":2019},
+    {"id":4,"nom":"Norris Lando","prenom":"Inconnu","age":25,"poids":70.00,"nationalite":"Britannique","equipe":"McLaren F1 Team","numeroVoiture":4,"points":310.5,"victoires":3,"anneeDebut":2019},
+    {"id":6,"nom":"Alonso","prenom":"Fernando","age":25,"poids":68.00,"nationalite":"Espagnol","equipe":"Aston Martin Aramco","numeroVoiture":14,"points":62.0,"victoires":32,"anneeDebut":2024},
+    {"id":7,"nom":"Snz","prenom":"Crls","age":29,"poids":66.00,"nationalite":"Espagnol","equipe":"Scuderia Ferrari","numeroVoiture":55,"points":200.0,"victoires":4,"anneeDebut":2015},
+    {"id":8,"nom":"Inconnu","prenom":"George","age":26,"poids":70.00,"nationalite":"Britannique","equipe":"Mercedes-AMG Petronas","numeroVoiture":63,"points":154.0,"victoires":2,"anneeDebut":2022}
+  ],
+  "vehicules": [
+    {"id":1,"modele":"RB20","constructeur":"Red Bull Racing","puissance":1000,"poids":798.00,"typeMoteur":"V6 Turbo Hybride","anneeFabrication":2024,"cylindree":1.6,"transmission":"Semi-automatique"},
+    {"id":2,"modele":"W15","constructeur":"Mercedes-AMG Petronas","puissance":990,"poids":800.00,"typeMoteur":"V6 Turbo Hybride","anneeFabrication":2024,"cylindree":1.6,"transmission":"Semi-auto"},
+    {"id":3,"modele":"SF-24","constructeur":"Scuderia Ferrari","puissance":1020,"poids":0.80,"typeMoteur":"V6 Turbo Hybride","anneeFabrication":2024,"cylindree":1.6,"transmission":"8 vitesses"},
+    {"id":4,"modele":"MCL38","constructeur":"McLaren F1 Team","puissance":1020,"poids":797.87,"typeMoteur":"Moteur Hybride Turbo","anneeFabrication":2024,"cylindree":1.6,"transmission":"Semi-automatique"},
+    {"id":5,"modele":"AMR24","constructeur":"Aston Martin Aramco","puissance":950,"poids":798.00,"typeMoteur":"Moteur à Combustion Interne","anneeFabrication":2024,"cylindree":0.0,"transmission":"Semi-automatique"}
+  ],
+  "courses": [
+    {"id":1,"nomGrandPrix":"Grand Prix de Monaco","circuit":"monaco grand prix","date":"2024-03-15","nombreTours":78,"vainqueur":"Verstappen","tempsTotal":5580.50},
+    {"id":2,"nomGrandPrix":"Grand Prix de Bahreïn","circuit":"Bahrain International Circuit","date":"2024-03-02","nombreTours":57,"vainqueur":"Verstappen","tempsTotal":5412.00},
+    {"id":3,"nomGrandPrix":"Grand Prix d'Australie","circuit":"Albert Park Circuit","date":"2024-24-03","nombreTours":58,"vainqueur":"Verstappen","tempsTotal":5601.30},
+    {"id":4,"nomGrandPrix":"Grand Prix d'Espagne","circuit":"barcelona cataluña","date":"2024-06-23","nombreTours":66,"vainqueur":"Verstappen","tempsTotal":0.00},
+    {"id":5,"nomGrandPrix":"Grand Prix de Spa","circuit":"Circuit de Spa-Francorchamps","date":"2024-07-28","nombreTours":44,"vainqueur":"Hamilton","tempsTotal":0.00}
+  ],
+  "pitStops": [
+    {"id":1,"idPilote":1,"tour":23,"heure":"14:32:10","duree":2.30,"typeArret":"Pneumatiques","pneumatiquesMontes":"Soft"},
+    {"id":2,"idPilote":2,"tour":30,"heure":"15:10:45","duree":2.00,"typeArret":"Pneumatiques","pneumatiquesMontes":"Medium"},
+    {"id":3,"idPilote":3,"tour":41,"heure":"00:00:00","duree":2.40,"typeArret":"Reparation","pneumatiquesMontes":"Hard"},
+    {"id":4,"idPilote":4,"tour":0,"heure":"00:00:00","duree":3.50,"typeArret":"Ravitaillement","pneumatiquesMontes":"Intermediaire"},
+    {"id":5,"idPilote":5,"tour":55,"heure":"16:05:33","duree":-1.50,"typeArret":"Pneumatiques","pneumatiquesMontes":"Pluie"},
+    {"id":6,"idPilote":99,"tour":12,"heure":"13:20:00","duree":130.00,"typeArret":"Pneus","pneumatiquesMontes":"INCONNU"}
+  ],
+  "entretiens": [
+    {"id":1,"idVehicule":1,"typeTravaux":"Révision moteur","duree":0.75,"date":"2024-03-15","technicienResponsable":"Jean Dupont"},
+    {"id":2,"idVehicule":2,"typeTravaux":"Changement boîte de vitesses","duree":1.00,"date":"1970-01-01","technicienResponsable":"Maria Garcia"},
+    {"id":3,"idVehicule":-1,"typeTravaux":"Vérification freins","duree":0.03,"date":"1970-01-01","technicienResponsable":"INCONNU"},
+    {"id":4,"idVehicule":4,"typeTravaux":"Remplacement pneumatiques","duree":2.25,"date":"2024-07-20","technicienResponsable":"Tom Baker"}
+  ]
+}

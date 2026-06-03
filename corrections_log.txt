@@ -1,0 +1,18 @@
+[2026-06-02 23:39:26][INFO] === Démarrage du système de correction F1 ===
+[2026-06-02 23:39:26][INFO] --- Correction des pilotes ---
+[2026-06-02 23:39:26][WARNING] [VALIDATION][Pilote id=3] Le poids du pilote doit être compris entre 50 et 120 kg (valeur : 30.84)
+[2026-06-02 23:39:26][WARNING] [DOUBLON] Pilote id=1 déjà traité — ligne ignorée
+[2026-06-02 23:39:26][INFO] --- Correction des véhicules ---
+[2026-06-02 23:39:26][WARNING] [VALIDATION][Vehicule id=3] Le poids du véhicule doit être compris entre 700 et 900 kg (valeur : 0.8)
+[2026-06-02 23:39:26][WARNING] [VALIDATION][Vehicule id=5] La cylindrée doit être comprise entre 0 et 10 litres (valeur : 0.0)
+[2026-06-02 23:39:26][INFO] --- Correction des courses ---
+[2026-06-02 23:39:26][WARNING] [VALIDATION][Course id=4] Le temps total de la course doit être positif (valeur : 0.0)
+[2026-06-02 23:39:26][WARNING] [VALIDATION][Course id=5] Le temps total de la course doit être positif (valeur : 0.0)
+[2026-06-02 23:39:26][INFO] --- Correction des pit stops ---
+[2026-06-02 23:39:26][WARNING] [VALIDATION][PitStop id=4] Le numéro de tour doit être compris entre 1 et 100 (valeur : 0)
+[2026-06-02 23:39:26][WARNING] [VALIDATION][PitStop id=5] La durée du pit stop doit être comprise entre 1.5 et 120 secondes (valeur : -1.5)
+[2026-06-02 23:39:26][WARNING] [VALIDATION][PitStop id=6] La durée du pit stop doit être comprise entre 1.5 et 120 secondes (valeur : 130.0)
+[2026-06-02 23:39:26][INFO] --- Correction des entretiens ---
+[2026-06-02 23:39:26][WARNING] [VALIDATION][Entretien id=3] L'identifiant du véhicule doit être un entier positif (valeur : -1)
+[2026-06-02 23:39:26][INFO] Export JSON terminé : c:\Users\USER\Desktop\projet_java\donnees_corrigees.json
+[2026-06-02 23:39:26][INFO] === Fin du traitement F1 ===

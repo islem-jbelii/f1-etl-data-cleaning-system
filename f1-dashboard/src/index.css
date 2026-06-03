@@ -1,0 +1,214 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * { box-sizing: border-box; }
+  body {
+    background-color: #0a0a0a;
+    color: #e5e5e5;
+    font-family: 'Share Tech Mono', 'Courier New', monospace;
+    margin: 0;
+    overflow-x: hidden;
+  }
+  ::-webkit-scrollbar       { width: 6px; }
+  ::-webkit-scrollbar-track { background: #111; }
+  ::-webkit-scrollbar-thumb { background: #E8002D; border-radius: 3px; }
+}
+
+@layer utilities {
+  .neon-red   { box-shadow: 0 0 8px #E8002D, 0 0 20px #E8002D44; }
+  .neon-gold  { box-shadow: 0 0 8px #FFD700, 0 0 20px #FFD70044; }
+  .neon-green { box-shadow: 0 0 8px #00ff88, 0 0 20px #00ff8844; }
+  .text-neon-red  { text-shadow: 0 0 8px #E8002D; }
+  .text-neon-gold { text-shadow: 0 0 10px #FFD700, 0 0 20px #FFD700; }
+  .card-bg    { background: linear-gradient(135deg, #111 0%, #1a1a1a 100%); }
+  .stripe-red {
+    background: repeating-linear-gradient(
+      45deg,#E8002D,#E8002D 3px,transparent 3px,transparent 12px
+    );
+  }
+}
+
+/* ═══════════════════════════════════════
+   VOITURE F1 — TRAVERSÉE DU HEADER
+════════════════════════════════════════ */
+@keyframes drive {
+  0%   { left: -140px; opacity: 0; }
+  5%   { opacity: 1; }
+  92%  { opacity: 1; }
+  100% { left: calc(100% + 20px); opacity: 0; }
+}
+
+.car-drive {
+  animation: drive 4.5s linear infinite;
+  will-change: left;
+  /* Légère oscillation verticale pour simuler les bosses */
+  animation: drive 4.5s linear infinite, carBounce 0.18s ease-in-out infinite;
+}
+
+@keyframes carBounce {
+  0%, 100% { margin-top: 0px; }
+  50%       { margin-top: 1px; }
+}
+
+.car-trail {
+  animation: drive 4.5s linear infinite;
+  animation-delay: 0.12s; /* légèrement en retard sur la voiture */
+  opacity: 0.4;
+}
+
+/* ═══════════════════════════════════════
+   SÉPARATEUR DAMIER
+════════════════════════════════════════ */
+.checkered-track {
+  background-image:
+    repeating-linear-gradient(
+      90deg,
+      #ffffff0f 0px, #ffffff0f 14px,
+      #00000000 14px, #00000000 28px
+    ),
+    repeating-linear-gradient(
+      180deg,
+      #ffffff0f 0px, #ffffff0f 50%,
+      #00000000 50%, #00000000 100%
+    );
+  background-size: 28px 100%;
+  animation: checkerScroll 1.2s linear infinite;
+}
+
+@keyframes checkerScroll {
+  0%   { background-position: 0 0; }
+  100% { background-position: 28px 0; }
+}
+
+/* Drapeau qui ondule */
+@keyframes flagWave {
+  0%,100% { transform: rotate(-4deg); }
+  50%      { transform: rotate(4deg); }
+}
+
+/* ═══════════════════════════════════════
+   LOG STREAM
+════════════════════════════════════════ */
+.log-scroll {
+  animation: logScroll 20s linear infinite;
+}
+@keyframes logScroll {
+  0%   { transform: translateY(0); }
+  100% { transform: translateY(-50%); }
+}
+
+/* ═══════════════════════════════════════
+   PROGRESS BAR
+════════════════════════════════════════ */
+.speed-bar {
+  height: 6px;
+  border-radius: 3px;
+}
+
+/* ═══════════════════════════════════════
+   CIRCUIT — TRACÉ ANIMÉ (dashoffset)
+════════════════════════════════════════ */
+.circuit-dash {
+  stroke-dasharray: 400;
+  stroke-dashoffset: 400;
+  animation: dashDraw 2s ease-out forwards;
+}
+@keyframes dashDraw {
+  to { stroke-dashoffset: 0; }
+}
+
+/* ═══════════════════════════════════════
+   PNEU — ROTATION LENTE
+════════════════════════════════════════ */
+.tyre-spin {
+  animation: tyreSpin 3s linear infinite;
+}
+@keyframes tyreSpin {
+  from { transform: rotate(0deg); }
+  to   { transform: rotate(360deg); }
+}
+
+/* ═══════════════════════════════════════
+   CARD — ENTRÉE PROGRESSIVE
+════════════════════════════════════════ */
+@keyframes cardFadeIn {
+  from { opacity: 0; transform: translateY(16px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+.card-enter {
+  animation: cardFadeIn 0.4s ease-out both;
+}
+
+/* ═══════════════════════════════════════
+   TEXTE BARRÉ — CORRECTION TABLE
+════════════════════════════════════════ */
+.correction-raw  { display: inline-block; }
+.correction-fixed { display: inline-block; }
+
+/* ═══════════════════════════════════════
+   LIVE TIMING — PULSE ROW
+════════════════════════════════════════ */
+@keyframes rowPulse {
+  0%,100% { opacity: 1; }
+  50%      { opacity: 0.7; }
+}
+.row-pulse { animation: rowPulse 1s ease-in-out; }
+
+/* ═══════════════════════════════════════
+   NEON SCAN LINE — effet CRT léger
+════════════════════════════════════════ */
+@keyframes scanLine {
+  0%   { transform: translateY(-100%); opacity: 0.03; }
+  100% { transform: translateY(100vh);  opacity: 0.03; }
+}
+.scan-line {
+  position: fixed;
+  top: 0; left: 0; right: 0;
+  height: 3px;
+  background: linear-gradient(transparent, #E8002D44, transparent);
+  animation: scanLine 8s linear infinite;
+  pointer-events: none;
+  z-index: 999;
+}
+
+/* ═══════════════════════════════════════
+   GLOW PULSE — bordures qui pulsent
+════════════════════════════════════════ */
+@keyframes glowPulse {
+  0%,100% { box-shadow: 0 0 4px currentColor; }
+  50%      { box-shadow: 0 0 16px currentColor, 0 0 30px currentColor; }
+}
+.glow-pulse { animation: glowPulse 3s ease-in-out infinite; }
+
+/* ═══════════════════════════════════════
+   HEADER — grille départ lights
+════════════════════════════════════════ */
+@keyframes lightOn {
+  0%,40%  { fill: #1a0000; }
+  50%,90% { fill: #E8002D; }
+  100%    { fill: #1a0000; }
+}
+.start-light { animation: lightOn 5s ease-in-out infinite; }
+.start-light:nth-child(2) { animation-delay: 0.4s; }
+.start-light:nth-child(3) { animation-delay: 0.8s; }
+.start-light:nth-child(4) { animation-delay: 1.2s; }
+.start-light:nth-child(5) { animation-delay: 1.6s; }
+
+/* ═══════════════════════════════════════
+   TOOLTIP CARD — fade in
+════════════════════════════════════════ */
+@keyframes tooltipFade {
+  from { opacity:0; transform:scale(0.95) translateY(4px); }
+  to   { opacity:1; transform:scale(1)    translateY(0);   }
+}
+.tooltip-fade { animation: tooltipFade 0.18s ease-out both; }
+
+/* ═══════════════════════════════════════
+   VOITURE — 2ème voiture décalée
+════════════════════════════════════════ */
+.car-drive-2 {
+  animation: drive 4.5s linear infinite;
+  animation-delay: -2.2s;
+}
